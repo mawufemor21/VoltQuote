@@ -5,6 +5,6 @@
    Leave both values blank to use VoltQuote offline on this device only.
 */
 window.VOLTQUOTE_CONFIG = {
-  supabaseUrl: "https://idjpzgrilwwazdarlcby.supabase.co",
-  supabaseAnonKey: "sb_publishable_yq3EqSDao27SJYUXDBiEkA_f7CBjPho"
+  supabaseUrl: "",
+  supabaseAnonKey: ""
 };
