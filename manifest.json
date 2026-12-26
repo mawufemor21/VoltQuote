@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "VoltQuote – Electrical & Solar Quotations",
+  "short_name": "VoltQuote",
+  "description": "Create electrical installation and solar quotations in GHS, NGN or USD.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#102a2c",
+  "theme_color": "#102a2c",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

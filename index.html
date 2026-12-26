@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="manifest" href="manifest.json"><title>VoltQuote</title><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><meta name="description" content="Installation quotes in cedis, naira or US dollars for house wiring, solar, CCTV, gate automation and access control."><meta name="theme-color" content="#102a2c"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<style>
+:root{--bg:#f3f6f5;--card:#fff;--ink:#102a2c;--line:#c4d2cf;--sun:#f2b705;--bad:#b3261e;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1c1e;--card:#15292b;--ink:#e7f0ee;--line:#35504f;--bad:#ff8a80;color-scheme:dark}}
+*{box-sizing:border-box}body{margin:0 auto;max-width:720px;padding:16px;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+h1{border-bottom:6px solid var(--sun);padding-bottom:8px}section{background:var(--card);border:1px solid var(--line);padding:14px;margin:14px 0;border-radius:6px}
+h2{font-size:1.1rem;margin:0 0 8px}label{display:block;font-size:.85rem}input,select{width:100%;padding:8px;font:inherit;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:4px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}.row{border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:10px}
+button{padding:10px 14px;font:inherit;border:0;border-radius:4px;background:var(--sun);color:#102a2c;cursor:pointer;margin:4px 4px 0 0}
+nav{display:flex;flex-wrap:wrap;gap:4px}nav button{flex:1 1 30%;margin:0;background:var(--card);color:var(--ink);border:1px solid var(--line)}nav button[aria-pressed="true"]{background:var(--sun);color:#102a2c;font-weight:700}
+body.home>:not(#home):not(script){display:none}body:not(.home) #home{display:none}
+body.home{background:#102a2c;color:#e7f0ee}#home header{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.2rem}#home header img{border-radius:10px;border:1px solid #35504f}
+#home svg{display:block;width:100%;margin:12px 0}#home h1{border:0;margin:0;padding:0;font-size:2.4rem;line-height:1.1;letter-spacing:-.02em}#home h2{margin:28px 0 4px}#home li{margin:6px 0}
+#home .cta{font-weight:700;border-radius:30px;padding:14px 24px}#home .card{display:block;width:100%;text-align:left;margin:10px 0 0;padding:14px 16px;background:#18363a;color:#e7f0ee;border:1px solid #35504f;border-radius:14px;transition:transform .2s,border-color .2s}
+#home .card:hover,#home .card:active{transform:translateY(-3px);border-color:#f2b705}#home .card strong{color:#f2b705;font-size:1.1rem}#home .card span{display:block;font-size:.9rem}
+.rays{transform-origin:60px 50px;animation:spin 12s linear infinite}.flow{animation:flow 1s linear infinite}.lit{animation:lit 3s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes flow{to{stroke-dashoffset:-22}}@keyframes lit{50%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){#home *{animation:none!important;transition:none!important}}
+table{width:100%;border-collapse:collapse}td{padding:4px 0;border-bottom:1px solid var(--line)}td+td{text-align:right}#warn{color:var(--bad)}
+@media print{:root{--bg:#fff;--card:#fff;--ink:#000}.no{display:none}section{border:0;padding:0}}
+</style></head><body class="home">
+<main id="home" class="no"><header><img src="icon-192.png" alt="" width="44" height="44"><span>VoltQuote</span></header><svg viewBox="0 0 360 180" role="img" aria-label="Sunlight powering a house"><g class="rays" stroke="#f2b705" stroke-width="4" stroke-linecap="round"><path d="M60 14v12M60 74v12M24 50h12M84 50h12M35 25l8 8M77 67l8 8M85 25l-8 8M43 67l-8 8"/></g><circle cx="60" cy="50" r="17" fill="#f2b705"/>
+<path d="M190 90l70-55 70 55M205 80v85h110V80" fill="none" stroke="#e7f0ee" stroke-width="7" stroke-linejoin="round"/><path d="M267 46l42 33-9 6-42-33z" fill="#4fa3c7"/>
+<g class="lit" fill="#f2b705"><path d="M222 105h26v22h-26zM272 105h26v22h-26z"/></g><path d="M250 165v-25h20v25" fill="#4fa3c7"/>
+<path class="flow" d="M60 72v68q0 25 25 25h120" fill="none" stroke="#f2b705" stroke-width="4" stroke-dasharray="10 12"/></svg><h1>Power up your quotes</h1><p>VoltQuote helps installers turn a site visit into a clear quote in cedis, naira or US dollars, then save it as a PDF or send it on WhatsApp.</p><button class="cta" data-go="ms">Start a solar quote</button><h2>What are you quoting?</h2><button class="card" data-go="mw"><strong>House wiring</strong><span>Price lighting points, sockets, cooker and AC points, consumer units and earthing for new builds or rewiring.</span></button><button class="card" data-go="ms"><strong>Solar</strong><span>Enter the appliances, get estimated panel, battery and inverter sizes, then price the system.</span></button><button class="card" data-go="mc"><strong>CCTV installation</strong><span>Quote cameras, recorders, storage, cabling and fitting for homes and businesses.</span></button><button class="card" data-go="mg"><strong>Gate automation</strong><span>Quote gate motors, racks, remotes, safety photocells and backup power.</span></button><button class="card" data-go="ma"><strong>Access control</strong><span>Quote keypads, card and fingerprint readers, electric locks and exit buttons.</span></button><h2>How it works</h2><ol><li>Choose the job and add the customer.</li><li>Enter quantities and your own prices.</li><li>Check the total, then save or send it.</li></ol><button class="card" data-go=""><strong>My saved quotes</strong><span>Sign in or open your quote history.</span></button></main>
+<h1>VoltQuote</h1><button class="no" id="goHome">Home</button>
+<nav class="no" aria-label="Type of job"><button id="mw">House wiring</button><button id="ms">Solar</button><button id="mc">CCTV</button><button id="mg">Gate automation</button><button id="ma">Access control</button></nav>
+<section class="no"><h2>Installer account</h2><div class="g" id="auth"><label>Email<input id="em" type="email" autocomplete="email"></label><label>Password<input id="pass" type="password" autocomplete="current-password"></label></div><button id="in">Sign in</button><button id="up">Create account</button><button id="forgot">Forgot password</button><button id="off" hidden>Sign out</button><button id="wipe" hidden>Delete my saved online data</button><div id="rec" hidden><label>New password<input id="np" type="password" autocomplete="new-password"></label><button id="setpw">Set new password</button></div><p id="st" role="status"></p></section>
+<section class="no"><h2>Customer</h2><label>Currency<select id="cur"><option value="GHS">Ghana cedis (GH₵)</option><option value="NGN">Nigerian naira (₦)</option><option value="USD">US dollars (US$)</option></select></label><div class="g" id="cust"></div></section>
+<section class="no"><h2>Payment details (the installer's)</h2><div class="g" id="pay"></div></section>
+<section class="no wiring"><h2 id="jobTitle"></h2><p><small>Price per item includes its materials.</small></p><div id="items"></div><button id="addItem">Add item</button><div class="g" id="wire"></div></section>
+<section class="no solar"><h2>Appliances</h2><div id="apps"></div><button id="add">Add appliance</button></section>
+<section class="no solar"><h2>Design assumptions</h2><div class="g" id="set"></div></section>
+<section class="no solar"><h2>Your prices (<span class="sym"></span>)</h2><div class="g" id="price"></div></section>
+<section><h2 id="who"></h2><p id="warn" role="alert"></p><table id="out"></table>
+<p class="wiring"><small>Estimate only, subject to site inspection. A qualified person must design, install and test the work.</small></p>
+<p class="solar"><small>Preliminary estimate. A qualified installer must confirm the site survey, panel string voltage, controller limits, cable sizes, fuses, earthing and equipment datasheets before installation.</small></p></section>
+<p class="no"><button id="keep">Save to history</button><button id="pdf">Save as PDF</button><button id="wa">Send summary on WhatsApp</button><button id="reset">Start new quote</button></p>
+<section class="no"><h2>Quote history</h2><input id="find" aria-label="Search by customer or quote number" placeholder="Search customer or quote number"><div id="hist"></div></section>
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+const F={cust:{name:["Customer name",""],phone:["WhatsApp number",""],biz:["Your business name",""],tel:["Your business phone",""],valid:["Quote valid for (days)",14],terms:["Payment and warranty terms",""]},
+pay:{momo:["MoMo or bank account number",""],momoName:["Account name (and bank)",""],link:["Payment link (https://)",""]},
+set:{sun:["Peak sun hours per day",4.5],eff:["System efficiency %",70],inv:["Inverter efficiency %",90],dod:["Battery usable depth %",80],days:["Backup days",1],volt:["System voltage",24],pw:["Panel watts",450],bv:["Battery volts",24],bah:["Battery Ah",100]},
+price:{pPanel:["Per panel",0],pBat:["Per battery",0],pInv:["Inverter",0],pCtl:["Charge controller(s)",0],pMat:["Mounting, cables, protection",0],pLab:["Labour and transport",0]},
+wire:{wLab:["Extra labour and transport",0]}};
+const items=()=>["Lighting point","Socket outlet","Air conditioner point","Cooker point","Consumer unit (fuse box)","Earthing"].map(n=>({n,q:0,p:0}));
+const NAMES={wiring:"House wiring",solar:"Solar",cctv:"CCTV",gate:"Gate automation",access:"Access control"};
+const EXTRA={cctv:["Camera","Recorder (DVR or NVR)","Hard disk","Power supply or PoE switch","Cable and connectors","Monitor","Installation labour and transport"],
+gate:["Gate motor kit","Gear rack (per metre)","Remote control","Safety photocells","Warning lamp","Backup battery","Installation labour and transport"],
+access:["Controller or keypad","Card or fingerprint reader","Electric or magnetic lock","Exit button","Cards or tags","Power supply with backup battery","Installation labour and transport"]};
+const jobs=()=>Object.fromEntries(Object.entries(EXTRA).map(([m,a])=>[m,a.map(n=>({n,q:0,p:0}))]));
+const cur=()=>D.mode=="wiring"?D.items:D.jobs[D.mode];
+const SYM={GHS:"GH₵ ",NGN:"₦",USD:"US$ "},sym=()=>SYM[D.cur]||SYM.GHS;
+function setCur(c){const old=D.cur||"GHS";if(c===old)return;const PK=[...Object.keys(F.price),"wLab"],lists=[["wiring",D.items||[]],...Object.entries(D.jobs||{})],b={v:{},p:{}};
+PK.forEach(k=>b.v[k]=D.v[k]);lists.forEach(([m,l])=>l.forEach(a=>b.p[m+":"+a.n]=a.p));D.books={...D.books,[old]:b};const nb=D.books[c]||{v:{},p:{}};
+PK.forEach(k=>{if(nb.v[k]===undefined)delete D.v[k];else D.v[k]=nb.v[k]});lists.forEach(([m,l])=>l.forEach(a=>a.p=nb.p[m+":"+a.n]||0));D.cur=c}
+const fresh=()=>({v:{},mode:"solar",items:items(),jobs:jobs(),apps:[{n:"LED bulbs",w:10,q:6,h:6,s:1},{n:"Fridge",w:150,q:1,h:10,s:3}]});
+let D=fresh();try{const s=JSON.parse(localStorage.getItem("solar"));if(s&&s.apps)D=s}catch(e){}
+const $=id=>document.getElementById(id),val=k=>{for(const g in F)if(F[g][k])return D.v[k]??F[g][k][1]};
+function field(box,label,value,type,on){const l=document.createElement("label");l.textContent=label;const i=document.createElement("input");i.type=type;i.value=value;if(type=="number"){i.min=0;i.step="any"}i.oninput=()=>{D.t=Date.now();on(i.value);calc()};l.append(i);box.append(l)}
+function draw(){D.items=D.items||items();D.jobs=D.jobs||jobs();D.mode=D.mode||"solar";setTimeout(list);for(const g in F){$(g).textContent="";for(const k in F[g])field($(g),F[g][k][0],val(k),(g=="cust"&&k!="valid")||g=="pay"?"text":"number",x=>D.v[k]=x)}
+$("apps").textContent="";D.apps.forEach((a,j)=>{const r=document.createElement("div");r.className="row g";
+[["n","Appliance","text"],["w","Watts each","number"],["q","Quantity","number"],["h","Hours per day","number"],["s","Start surge (× watts)","number"]].forEach(([k,t,y])=>field(r,t,a[k],y,x=>a[k]=x));
+const b=document.createElement("button");b.textContent="Remove";b.onclick=()=>{D.t=Date.now();D.apps.splice(j,1);draw()};r.append(b);$("apps").append(r)});
+$("items").textContent="";(cur()||[]).forEach((a,j)=>{const r=document.createElement("div");r.className="row g";[["n","Item","text"],["q","Quantity","number"],["p","Price each","number"]].forEach(([k,t,y])=>field(r,t,a[k],y,x=>a[k]=x));
+const b=document.createElement("button");b.textContent="Remove";b.onclick=()=>{D.t=Date.now();cur().splice(j,1);draw()};r.append(b);$("items").append(r)});calc()}
+const TABS=[["mw","wiring"],["ms","solar"],["mc","cctv"],["mg","gate"],["ma","access"]];
+let summary="",user=null,ready=false,timer;
+function payRows(total,missing){return[["Terms",val("terms")||"To be agreed"],...(val("momo")?[["Pay to",val("momo")+(val("momoName")?" ("+val("momoName")+")":"")]]:[]),...(/^https:\/\/\S+$/.test(val("link"))?[["Pay online",val("link")]]:[]),...(val("momo")||val("link")?[["Payment reference",D.no||"Save to history first"]]:[]),["Total",missing?"Not priced yet":sym()+total.toLocaleString("en-GH",{maximumFractionDigits:2})]]}
+function show(rows,missing,note){rows.forEach(r=>{const tr=$("out").insertRow();r.forEach(c=>tr.insertCell().textContent=c)});if(!missing)summary=$("who").textContent+"\n"+rows.map(r=>r.join(": ")).join("\n")+"\n"+note;save()}
+function wiring(){const used=cur().filter(a=>+a.q>0),lab=D.mode=="wiring"?+val("wLab")||0:0;
+const bad=lab<0||cur().some(a=>a.q<0||a.p<0),missing=bad||!used.length||used.some(a=>!(a.p>0));
+$("warn").textContent=bad?"Quantities and prices cannot be negative.":!used.length?"Enter a quantity for at least one item.":missing?"Enter a price for every item you are quoting.":"";
+const total=used.reduce((t,a)=>t+a.q*a.p,lab);
+show([...used.map(a=>[(a.n||"Item")+" × "+a.q,a.p>0?sym()+(a.q*a.p).toFixed(2):"No price"]),...(lab>0?[["Extra labour and transport",sym()+lab.toFixed(2)]]:[]),...payRows(total,missing)],missing,"Estimate, subject to site inspection.")}
+function calc(){$("cur").value=D.cur||"GHS";document.querySelectorAll(".sym").forEach(e=>e.textContent=sym().trim());const w=D.mode!="solar";document.querySelectorAll(".wiring").forEach(e=>e.hidden=!w);document.querySelectorAll(".solar").forEach(e=>e.hidden=w);for(const[id,m]of TABS)$(id).setAttribute("aria-pressed",D.mode===m);$("wire").hidden=D.mode!="wiring";$("jobTitle").textContent=NAMES[D.mode]+" items and prices ("+sym().trim()+")";
+const n=k=>+val(k)||0;let wh=0,run=0,extra=0;
+D.apps.forEach(a=>{const p=a.w*a.q;wh+=p*a.h;run+=+p;extra=Math.max(extra,a.w*(Math.max(1,a.s)-1))});
+const errs=[];
+if(!(wh>0))errs.push("Add at least one appliance with watts, quantity and hours.");
+if(D.apps.some(a=>a.h>24||a.w<0||a.q<0||a.h<0))errs.push("Check appliances: no negative values, and no more than 24 hours.");
+if(["sun","eff","inv","dod","days","volt","pw","bv","bah"].some(k=>!(n(k)>0))||["eff","inv","dod"].some(k=>n(k)>100))errs.push("Check the design assumptions.");
+const series=n("volt")/n("bv");if(!Number.isInteger(series))errs.push("System voltage must be a whole multiple of battery volts.");
+const need=Math.max(run*1.25,(run+extra)/2),size=[1000,1500,2000,3000,5000,8000,10000].find(x=>x>=need);
+if(!size)errs.push("Load is above 10 kW. This needs a custom design.");
+$("who").textContent=NAMES[D.mode]+" quote"+(val("name")?" for "+val("name"):"")+(val("biz")?" from "+val("biz"):"")+(val("tel")?" ("+val("tel")+")":"")+(D.no?". No. "+D.no+", "+D.date+", valid "+val("valid")+" days":"");
+$("out").textContent="";summary="";
+if(w)return wiring();
+if(errs.length){$("warn").textContent=errs.join(" ");save();return}
+const panels=Math.ceil(wh/(n("sun")*n("eff")/100)/n("pw")),ah=wh*n("days")/(n("volt")*n("dod")/100*n("inv")/100),bats=series*Math.ceil(ah/n("bah")),amps=Math.ceil(panels*n("pw")/n("volt")*1.25);
+const total=panels*n("pPanel")+bats*n("pBat")+n("pInv")+n("pCtl")+n("pMat")+n("pLab");
+const missing=Object.keys(F.price).some(k=>!(n(k)>0));
+$("warn").textContent=missing?"Enter all prices to get a total.":"";
+const rows=[["Daily energy",(wh/1000).toFixed(2)+" kWh"],["Panels",panels+" × "+n("pw")+" W"],["Batteries",bats+" × "+n("bv")+" V "+n("bah")+" Ah"],["Inverter",size+" W, "+n("volt")+" V"],["MPPT charge control, total",amps+" A or more"],...payRows(total,missing)];
+show(rows,missing,"Preliminary estimate, subject to site survey.")}
+function save(){try{localStorage.setItem("solar",JSON.stringify(D))}catch(e){}if(ready){clearTimeout(timer);timer=setTimeout(push,800)}}
+for(const[id,m]of TABS)$(id).onclick=()=>{if(D.mode!==m){D.mode=m;delete D.no;delete D.date;D.t=Date.now();draw()}};
+$("addItem").onclick=()=>{D.t=Date.now();cur().push({n:"",q:1,p:0});draw()};
+$("cur").onchange=()=>{setCur($("cur").value);delete D.no;delete D.date;D.t=Date.now();draw()};
+$("add").onclick=()=>{D.t=Date.now();D.apps.push({n:"",w:0,q:1,h:1,s:1});draw()};
+$("pdf").onclick=()=>summary?print():alert("Complete the sizing and prices first.");
+$("wa").onclick=()=>{if(!summary)return alert("Complete the sizing and prices first.");let p=val("phone").replace(/\D/g,"").replace(/^0/,D.cur=="NGN"?"234":"233");open("https://wa.me/"+p+"?text="+encodeURIComponent(summary))};
+$("reset").onclick=()=>{if(confirm("Clear this customer and quantities? Prices are kept.")){const v={...D.v};delete v.name;delete v.phone;const h=D.hist,m=D.mode,it=(D.items||items()).map(a=>({...a,q:0})),jb=copy(D.jobs||jobs());Object.values(jb).flat().forEach(a=>a.q=0);const c=D.cur,bk=D.books;D=fresh();D.cur=c;D.books=bk;D.mode=m;D.items=it;D.jobs=jb;D.hist=h;D.v=v;D.u=user?.id;D.t=Date.now();draw()}};
+draw();
+const enter=()=>{document.body.classList.remove("home");scrollTo(0,0)};
+document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{enter();if(b.dataset.go)$(b.dataset.go).click()});
+$("goHome").onclick=()=>{document.body.classList.add("home");scrollTo(0,0)};
+if(/type=recovery|code=/.test(location.href))enter();
+const copy=x=>JSON.parse(JSON.stringify(x));
+function list(){const q=$("find").value.toLowerCase();$("hist").textContent="";(D.hist||[]).filter(e=>(e.no+" "+(e.v.name||"")).toLowerCase().includes(q)).forEach(e=>{const d=document.createElement("div");d.className="row";d.textContent=e.no+", "+NAMES[e.mode||"solar"]+", "+(e.v.name||"No name")+", "+e.date+" ";
+const o=document.createElement("button");o.textContent="Open";o.onclick=()=>{setCur(e.cur||"GHS");const now={};for(const k in F.pay)now[k]=val(k);Object.assign(D,{v:{...copy(e.v),...now},apps:copy(e.apps),mode:e.mode||"solar",...(e.mode=="wiring"?{items:copy(e.items)}:EXTRA[e.mode]?{jobs:{...D.jobs,[e.mode]:copy(e.items)}}:{}),no:e.no,date:e.date,t:Date.now()});draw()};
+const x=document.createElement("button");x.textContent="Delete";x.onclick=()=>{if(confirm("Delete quote "+e.no+"?")){D.hist=D.hist.filter(i=>i!==e);D.t=Date.now();save();list()}};const st=document.createElement("select");st.setAttribute("aria-label","Payment status for "+e.no);["Unpaid","Deposit paid","Fully paid"].forEach(t=>{const p=document.createElement("option");p.textContent=t;st.append(p)});st.value=e.status||"Unpaid";st.onchange=()=>{e.status=st.value;D.t=Date.now();save()};d.append(st,o,x);$("hist").append(d)})}
+$("find").oninput=list;
+$("keep").onclick=()=>{if(!summary)return alert("Complete the sizing and prices first.");const old=(D.hist||[]).find(e=>e.no===D.no);if(!D.no||(old&&(old.v.name||"")!==(D.v.name||""))){D.date=new Date().toISOString().slice(0,10);D.no="Q"+D.date.replace(/-/g,"")+"-"+Date.now().toString().slice(-5)}D.t=Date.now();D.hist=[{no:D.no,date:D.date,v:copy(D.v),apps:copy(D.apps),cur:D.cur||"GHS",mode:D.mode,items:copy(cur()||[]),status:(D.hist||[]).find(e=>e.no===D.no)?.status||"Unpaid"},...(D.hist||[]).filter(e=>e.no!==D.no)];calc();list()};
+if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js");
+// Paste your Supabase project values here. The anon (publishable) key is safe to publish only with schema.sql applied.
+const URL_=window.VOLTQUOTE_CONFIG?.supabaseUrl||"",KEY=window.VOLTQUOTE_CONFIG?.supabaseAnonKey||"";
+const db=URL_&&KEY&&window.supabase?supabase.createClient(URL_,KEY):null;
+const say=t=>$("st").textContent=t;
+async function push(){if(!user)return;const{error}=await db.from("quotes").upsert({user_id:user.id,data:D});say(error?"Saved on this device only: "+error.message:"Saved to your account.")}
+async function load(u){user=u;ready=false;$("off").hidden=false;$("auth").hidden=$("in").hidden=$("up").hidden=true;
+if(D.u&&D.u!==u.id)D=fresh();
+const{data,error}=await db.from("quotes").select("data").maybeSingle();
+if(error){say("Cloud unavailable. Your quotes remain saved on this device.");draw();return}
+if(data&&(D.u!==u.id||(data.data.t||0)>(D.t||0)))D=data.data;
+D.u=u.id;ready=true;try{localStorage.setItem("solar",JSON.stringify(D))}catch(e){}draw();$("wipe").hidden=false;say("Signed in as "+u.email)}
+async function auth(create){const c={email:$("em").value.trim(),password:$("pass").value};
+const{data,error}=await db.auth[create?"signUp":"signInWithPassword"](c);
+if(error)return say(error.message);if(!data.session)return say("Check your email to confirm your account, then sign in.");load(data.session.user)}
+if(db){$("in").onclick=()=>auth(false);$("up").onclick=()=>auth(true);
+$("off").onclick=async()=>{clearTimeout(timer);if(ready)await push();await db.auth.signOut({scope:"local"});location.reload()};
+db.auth.getSession().then(({data})=>data.session&&load(data.session.user));
+db.auth.onAuthStateChange(e=>{if(e==="PASSWORD_RECOVERY"){enter();$("rec").hidden=false}});
+$("forgot").onclick=async()=>{const email=$("em").value.trim();if(!email)return say("Enter your email first.");const{error}=await db.auth.resetPasswordForEmail(email,{redirectTo:location.href.split("#")[0]});say(error?error.message:"If that account exists, a reset link has been sent.")};
+$("setpw").onclick=async()=>{const{error}=await db.auth.updateUser({password:$("np").value});say(error?error.message:"Password changed.");if(!error)$("rec").hidden=true};
+$("wipe").onclick=async()=>{if(!confirm("Delete all your saved quotes and prices? Your login stays."))return;ready=false;clearTimeout(timer);const{error}=await db.from("quotes").delete().eq("user_id",user.id);if(error){ready=true;return say(error.message)}try{localStorage.removeItem("solar")}catch(e){}await db.auth.signOut({scope:"local"});location.reload()};
+addEventListener("online",()=>{if(user&&!ready)load(user);else if(user&&ready)push()})}
+else{$("in").onclick=$("up").onclick=$("forgot").onclick=()=>say("Accounts are not available. Check the Supabase settings and your connection.")}
+</script><p class="no"><a href="privacy.html">Privacy notice</a></p>
+</body></html>
